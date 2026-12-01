@@ -43,3 +43,7 @@ Un departamento tiene muchos empleados (1:N). Cada empleado pertenece a un solo 
 ## Diagrama
 
 ![Diagrama relacional](empleados_db.png)
+
+## Evidencia
+
+![Resultado del JOIN](evidencia_join.png)
