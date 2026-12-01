@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS `empleados_db`.`Departamentos` (
   `ID_Departamento` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `Nombre_Departamento` VARCHAR(100) NOT NULL,
   PRIMARY KEY (`ID_Departamento`),
-  UNIQUE INDEX `Nombre_Departamento_UNIQUE` (`Nombre_Departamento` ASC) VISIBLE)
+  UNIQUE INDEX `Nombre_Departamento_UNIQUE` (`Nombre_Departamento` ASC))
 ENGINE = InnoDB;
 
 
@@ -39,7 +39,7 @@ CREATE TABLE IF NOT EXISTS `empleados_db`.`Empleados` (
   `Salario` DECIMAL(12,2) NOT NULL,
   `ID_Departamento` INT UNSIGNED NOT NULL,
   PRIMARY KEY (`ID_Empleado`),
-  INDEX `fk_Empleados_Departamentos_idx` (`ID_Departamento` ASC) VISIBLE,
+  INDEX `fk_Empleados_Departamentos_idx` (`ID_Departamento` ASC),
   CONSTRAINT `fk_Empleados_Departamentos`
     FOREIGN KEY (`ID_Departamento`)
     REFERENCES `empleados_db`.`Departamentos` (`ID_Departamento`)
